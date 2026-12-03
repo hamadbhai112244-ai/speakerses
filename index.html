@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fix My Speakers: Complete Guide to Troubleshooting Audio</title>
+<meta name="description" content="Fix my speakers with this complete troubleshooting guide for Android, Windows and Mac. Learn the causes of audio problems, quick fixes and when to get repairs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12183A;--ink2:#1D2557;--violet:#5B4BFF;--amber:#FFB020;--mist:#F5F6FB;--line:#E3E6F3;--text:#3A4160;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.75;font-size:17px}
+h1,h2,h3{font-family:Sora,sans-serif;color:var(--ink);line-height:1.2}
+a{color:var(--violet);font-weight:600;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 28px}
+.read{max-width:820px;margin:0 auto}
+/* header */
+header{background:var(--ink);position:sticky;top:0;z-index:20}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px;white-space:nowrap}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px Sora,sans-serif;color:#fff;text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--violet);display:grid;place-items:center}
+nav{display:flex;gap:26px;align-items:center;overflow-x:auto}
+nav a{color:#C9CEF2;font-size:15px;font-weight:500;text-decoration:none}
+nav a:hover{color:#fff}
+nav .cta{background:var(--amber);color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--ink) 0%,var(--ink2) 60%,#2E2A8F 100%);color:#D6DAF7;padding:96px 0 110px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:460px;height:460px;border-radius:50%;border:60px solid rgba(91,75,255,.25);box-shadow:0 0 0 70px rgba(91,75,255,.1)}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(34px,5.4vw,62px);font-weight:800;max-width:860px;margin-bottom:26px}
+.hero p{font-size:19px;max-width:760px;margin-bottom:16px}
+.hero p a{color:var(--amber)}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-block;padding:14px 28px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.b1{background:var(--amber);color:var(--ink)}
+.b2{border:2px solid rgba(255,255,255,.35);color:#fff}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:54px;padding-top:30px;border-top:1px solid rgba(255,255,255,.18)}
+.stats b{display:block;font:700 22px Sora,sans-serif;color:#fff}
+.stats span{font-size:14px}
+/* sections */
+section{padding:84px 0}
+section.alt{background:var(--mist)}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;margin-bottom:22px}
+h3{font-size:21px;margin-bottom:10px}
+p{margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-top:36px}
+.card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--violet);border-radius:14px;padding:28px}
+.card:nth-child(even){border-left-color:var(--amber)}
+.card p{margin:0}
+.dev{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px;margin-top:36px}
+.dev .card{border-left:0;border-top:5px solid var(--violet)}
+.tips{list-style:none;margin-top:28px}
+.tips li{padding:18px 22px;background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px}
+.tips strong{color:var(--ink)}
+.tbl{overflow-x:auto;margin-top:30px;border-radius:14px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:620px}
+th{background:var(--ink);color:#fff;text-align:left;padding:15px 20px;font:600 15px Sora,sans-serif}
+td{padding:14px 20px;border-top:1px solid var(--line);font-size:16px}
+tr:nth-child(even) td{background:var(--mist)}
+td:first-child{font-weight:600;color:var(--ink)}
+.callout{background:var(--ink);color:#D6DAF7;border-radius:18px;padding:40px;margin-top:36px}
+.callout h3{color:#fff}
+.callout p{margin:0}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px}
+summary{cursor:pointer;padding:20px 24px;font:600 17px Sora,sans-serif;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--violet);font-size:24px;line-height:1}
+details[open] summary:after{content:"–"}
+details[open]{border-color:var(--violet)}
+details p{padding:0 24px 22px;margin:0}
+.end{background:linear-gradient(135deg,var(--violet),#3B2FC9);color:#fff;text-align:center}
+.end h2{color:#fff}
+.end p{max-width:680px;margin:0 auto 26px;color:#E5E3FF}
+/* footer */
+footer{background:var(--ink);color:#AEB4DD;padding:60px 0 28px}
+.ft{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.14)}
+.ft p{max-width:380px;margin-top:14px;font-size:15px}
+.soc{display:flex;gap:12px;margin-top:6px}
+.soc a{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;transition:.2s}
+.soc a:hover{background:var(--amber)}
+.soc svg{width:20px;height:20px;fill:#fff}
+.soc a:hover svg{fill:var(--ink)}
+.ft h4{color:#fff;font:700 16px Sora,sans-serif;margin-bottom:14px}
+.copy{text-align:center;font-size:14px;padding-top:24px}
+@media(max-width:760px){nav a:not(.cta){display:none}.hero{padding:64px 0 76px}section{padding:60px 0}.callout{padding:28px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></i>Fix My Speakers</a>
+<nav><a href="#causes">Causes</a><a href="#devices">Device Fixes</a><a href="#quality">Sound Quality</a><a href="#faq">FAQs</a><a class="cta" href="#table">Quick Fix Table</a></nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1>Fix My Speakers: Complete Guide to Troubleshooting Audio</h1>
+<p>Speakers are an important part of our everyday digital experience. Whether you are listening to music, watching movies, playing games, attending online meetings, or enjoying videos, clear sound makes everything more enjoyable. However, audio problems can appear unexpectedly and interrupt your experience.</p>
+<p>If you are searching for <a href="https://fixmyspeakertest.com/">Fix My Speakers</a>, you probably want a simple and effective way to identify sound problems and restore your device's audio.</p>
+<p>Speaker issues can happen on smartphones, laptops, desktop computers, tablets, headphones, and external audio systems. Sometimes the sound becomes distorted, while in other situations, speakers stop producing audio completely. These problems may result from incorrect volume settings, software glitches, blocked speaker openings, outdated drivers, Bluetooth connection issues, or physical damage.</p>
+<p>The good news is that many common speaker problems can be resolved without professional repair. This guide explains how to troubleshoot speakers, identify common audio issues, improve sound quality, and understand when expert assistance may be necessary.</p>
+<div class="btns"><a class="btn b1" href="#devices">Start Troubleshooting</a><a class="btn b2" href="#table">See Quick Solutions</a></div>
+<div class="stats"><div><b>6</b><span>Common causes explained</span></div><div><b>3</b><span>Platforms covered</span></div><div><b>12</b><span>Questions answered</span></div></div>
+</div></div>
+
+<section><div class="wrap"><div class="read">
+<h2>What Does Fix My Speakers Mean?</h2>
+<p>Fix My Speakers refers to the process of identifying and resolving problems that prevent speakers from producing clear and consistent sound. It can involve basic troubleshooting, software adjustments, cleaning, audio testing, and hardware repairs.</p>
+<p>When a speaker does not work correctly, the first step is understanding the type of problem. For example, a device may produce no sound at all, play audio through only one speaker, or generate unwanted noise.</p>
+<p>Different devices require different troubleshooting methods. A smartphone may need a volume or audio-output adjustment, while a Windows computer might require checking its sound drivers or playback settings.</p>
+<p>Understanding the cause of the issue makes it easier to choose the right solution instead of making unnecessary changes.</p>
+</div></div></section>
+
+<section class="alt" id="causes"><div class="wrap">
+<div class="read"><h2>Common Reasons Why Speakers Stop Working</h2>
+<p>Several factors can affect speaker performance. Identifying the underlying cause is important before attempting repairs.</p></div>
+<div class="grid">
+<div class="card"><h3>1. Incorrect Volume Settings</h3><p>One of the most common reasons for missing audio is an incorrect volume setting. Your device may be muted, or the media volume may be turned down even when the ringtone volume is high. Some applications also have individual volume controls. Therefore, checking both system and application settings is a useful first step.</p></div>
+<div class="card"><h3>2. Dust and Dirt Accumulation</h3><p>Smartphone and laptop speakers have small openings that can collect dust, lint, and other particles over time. When these openings become blocked, sound may become quieter or less clear. Regular and careful cleaning can help maintain normal audio performance.</p></div>
+<div class="card"><h3>3. Software Problems</h3><p>Temporary software glitches can prevent speakers from working correctly. These issues may occur after an operating system update, application installation, or unexpected system error. Restarting the device can sometimes resolve temporary audio problems.</p></div>
+<div class="card"><h3>4. Bluetooth Connection Issues</h3><p>Many devices automatically connect to previously paired Bluetooth headphones, earbuds, or speakers. As a result, sound may play through another device instead of the built-in speakers. Checking the selected audio output can help identify this problem.</p></div>
+<div class="card"><h3>5. Outdated or Missing Audio Drivers</h3><p>Windows computers depend on audio drivers to communicate with sound hardware. If a driver becomes outdated, damaged, or incompatible, speakers may stop working properly. Updating or reinstalling the correct driver can sometimes restore audio functionality.</p></div>
+<div class="card"><h3>6. Physical Speaker Damage</h3><p>Speakers can become damaged through accidental drops, liquid exposure, excessive volume, or normal wear and tear. Physical damage may cause crackling, distorted sound, reduced volume, or complete audio failure. These problems may require professional inspection.</p></div>
+</div></div></section>
+
+<section id="devices"><div class="wrap">
+<div class="read"><h2>How to Fix My Speakers on Different Devices</h2>
+<p>The troubleshooting process depends on the device you are using. Below are practical methods for common platforms. If you want to confirm whether your sound is really fixed, you can <a href="https://example.com/">test your speakers online</a> after each step.</p></div>
+<div class="dev">
+<div class="card"><h3>Fix Speakers on Android Phones</h3>
+<p>Android smartphones sometimes experience sound problems because of incorrect settings, blocked speaker openings, or temporary software issues.</p>
+<p>Start by increasing the media volume using the physical volume buttons. Make sure your phone is not connected to Bluetooth headphones or another audio device.</p>
+<p>Next, restart your smartphone and test the speakers using a trusted music or video application.</p>
+<p>If the sound remains unclear, inspect the speaker openings for visible dust. Use a clean, soft, dry brush to remove loose debris gently. Avoid inserting sharp objects into the openings or applying liquid directly to the speaker.</p>
+<p>If the problem started after installing an application, check whether that application has affected your device's audio settings.</p></div>
+<div class="card"><h3>Fix Speakers on Windows Computers</h3>
+<p>Windows computers provide several audio settings that can help resolve speaker problems.</p>
+<p>First, click the speaker icon on the taskbar and check whether the volume is muted. Then open the sound settings and confirm that your intended speakers are selected as the output device.</p>
+<p>If the speakers still do not work, open Device Manager and locate the audio device under Sound, video and game controllers. Check for available driver updates through Windows Update or the computer manufacturer's official support website.</p>
+<p>You can also use the Windows audio troubleshooter to identify common configuration problems.</p>
+<p>Restarting your computer after making changes may help restore normal audio operation.</p></div>
+<div class="card"><h3>Fix Speakers on Mac</h3>
+<p>Mac users can troubleshoot audio problems through the system settings.</p>
+<p>Open System Settings and select Sound. Under Output, choose the correct built-in or external speakers.</p>
+<p>Check the output volume and make sure the mute option is disabled. If an external display, headphones, or Bluetooth device is connected, disconnect it temporarily and test the built-in speakers.</p>
+<p>Restarting your Mac can also help resolve temporary software problems.</p>
+<p>If the issue continues, check for available macOS updates and consult Apple's support resources.</p></div>
+</div></div></section>
+
+<section class="alt" id="quality"><div class="wrap"><div class="read">
+<h2>Useful Methods to Improve Speaker Sound Quality</h2>
+<p>Sometimes speakers are working but the audio does not sound as clear as expected. In such situations, a few adjustments may improve the listening experience.</p>
+<ul class="tips">
+<li><strong>Adjust the Volume:</strong> Avoid keeping your speakers at maximum volume for extended periods, especially when distortion appears. A moderate volume level often provides clearer sound.</li>
+<li><strong>Check Audio Equalizer Settings:</strong> Equalizer settings control different sound frequencies. Adjusting bass, midrange, and treble can help create a more balanced listening experience.</li>
+<li><strong>Use a Reliable Audio Source:</strong> Poor-quality recordings or compressed audio files may sound unclear even when your speakers are functioning correctly.</li>
+<li><strong>Keep Speaker Openings Clean:</strong> Dust and dirt can affect sound output. Carefully remove visible debris using suitable dry cleaning tools.</li>
+<li><strong>Check Audio Connections:</strong> External speakers may produce poor sound when cables are loose, damaged, or connected to the wrong port.</li>
+<li><strong>Update Software:</strong> Operating system and driver updates can resolve compatibility problems that affect audio performance.</li>
+</ul></div></div></section>
+
+<section id="table"><div class="wrap">
+<div class="read"><h2>Common Speaker Problems and Their Solutions</h2>
+<p>The following table provides a quick overview of common audio problems and possible troubleshooting methods.</p></div>
+<div class="tbl"><table>
+<thead><tr><th>Speaker Problem</th><th>Possible Cause</th><th>Recommended Solution</th></tr></thead>
+<tbody>
+<tr><td>No Sound</td><td>Muted volume or incorrect output</td><td>Check audio settings</td></tr>
+<tr><td>Low Volume</td><td>Blocked speaker openings</td><td>Clean carefully</td></tr>
+<tr><td>Crackling Sound</td><td>Distortion or hardware damage</td><td>Lower volume and test</td></tr>
+<tr><td>One Speaker Not Working</td><td>Connection or balance settings</td><td>Check audio balance</td></tr>
+<tr><td>Bluetooth Audio Issue</td><td>Incorrect paired device</td><td>Select the correct output</td></tr>
+<tr><td>Windows Audio Failure</td><td>Driver problems</td><td>Update audio drivers</td></tr>
+<tr><td>Distorted Sound</td><td>Excessive volume</td><td>Reduce volume</td></tr>
+<tr><td>Intermittent Audio</td><td>Loose connection</td><td>Check cables and ports</td></tr>
+</tbody></table></div>
+<div class="read" style="margin-top:22px"><p>These solutions address common causes, but persistent problems may require additional diagnosis.</p></div>
+</div></section>
+
+<section class="alt"><div class="wrap"><div class="read">
+<h2>Best Practices for Maintaining Your Speakers</h2>
+<p>Proper maintenance can help prevent many audio-related problems. Speakers are sensitive electronic components, so taking care of them can improve their lifespan and performance.</p>
+<p>Keep your devices away from excessive moisture and avoid exposing them to unnecessary heat. Water damage can affect internal speaker components and may cause permanent problems.</p>
+<p>Clean speaker openings carefully and regularly. A soft, dry brush is generally preferable to sharp objects or liquids.</p>
+<p>Avoid repeatedly playing audio at extremely high volume, particularly when the sound begins to crackle or distort.</p>
+<p>For external speakers, check cables and connectors occasionally. Damaged cables can create intermittent sound problems that may appear to be speaker failures.</p>
+<p>It is also helpful to keep your operating system and audio drivers updated through official sources.</p>
+</div></div></section>
+
+<section><div class="wrap"><div class="read">
+<h2>When Should You Get Professional Speaker Repair?</h2>
+<p>Basic troubleshooting can resolve many audio problems, but some situations require professional assistance.</p>
+<p>If your speakers stop working after a device has been dropped or exposed to water, there may be internal hardware damage. Similarly, persistent crackling, unusual vibrations, burning smells, or complete audio failure can indicate a more serious issue.</p>
+<p>Laptop and smartphone speakers are often integrated into the device, making repairs more complicated than adjusting software settings.</p>
+<div class="callout"><h3>Safety first</h3><p>Avoid opening electronic devices unless you have the necessary experience and tools. Incorrect repairs can damage additional components or create safety risks. A qualified technician can inspect the speaker hardware, connectors, audio circuitry, and other components to determine the appropriate repair.</p></div>
+</div></div></section>
+
+<section class="alt"><div class="wrap"><div class="read">
+<h2>Benefits of Fixing Speaker Problems Early</h2>
+<p>Ignoring speaker problems can make everyday device usage inconvenient. Small issues, such as loose connections or incorrect audio settings, may be easy to resolve when identified early.</p>
+<p>Restoring proper sound also improves the experience of watching videos, listening to music, attending meetings, and playing games.</p>
+<p>Early troubleshooting can help you avoid unnecessary replacement costs. For example, changing the selected audio output may solve a problem that initially appears to be a damaged speaker.</p>
+<p>Regular maintenance and timely software updates also help keep your audio equipment functioning properly.</p>
+</div></div></section>
+
+<section class="end"><div class="wrap"><div class="read">
+<h2>Conclusion</h2>
+<p>Searching for Fix My Speakers usually means you want to restore clear sound without spending unnecessary time or money. Fortunately, many common speaker problems can be resolved through simple troubleshooting methods.</p>
+<p>Checking volume settings, selecting the correct audio output, cleaning speaker openings, restarting devices, and updating audio drivers are useful starting points. These methods can help resolve several problems affecting Android phones, Windows computers, Macs, and external audio systems.</p>
+<p>However, physical damage, water exposure, and persistent sound distortion may require professional repair. Understanding the cause of an audio issue is the most important step toward finding the right solution.</p>
+<p>By following proper maintenance practices and addressing problems early, you can improve speaker performance and enjoy a better audio experience across your devices.</p>
+</div></div></section>
+
+<section id="faq"><div class="wrap"><div class="read">
+<h2>Frequently Asked Questions (FAQs)</h2>
+<details><summary>1. How can I fix my speakers if there is no sound?</summary><p>First, check the volume and mute settings. Confirm that the correct audio output is selected, disconnect unnecessary Bluetooth devices, and restart your device.</p></details>
+<details><summary>2. Why are my speakers producing distorted sound?</summary><p>Distorted sound may result from excessive volume, damaged speaker components, poor-quality audio files, or loose connections. Reduce the volume and test another audio source.</p></details>
+<details><summary>3. How do I fix my phone speakers?</summary><p>Check media volume, disconnect Bluetooth devices, restart your phone, and inspect the speaker openings for dust. If the problem continues, consider professional inspection.</p></details>
+<details><summary>4. Can dust affect speaker performance?</summary><p>Yes. Dust and debris can block speaker openings and reduce sound clarity. Use a soft, dry brush to clean visible debris carefully.</p></details>
+<details><summary>5. How do I fix speakers on Windows 11?</summary><p>Open Settings, select System, and then Sound. Choose the correct output device, check volume settings, and use the audio troubleshooter if necessary.</p></details>
+<details><summary>6. Why is sound coming from only one speaker?</summary><p>This may happen because of incorrect audio balance settings, loose cables, connection problems, or damaged speaker hardware. Check the balance and connections first.</p></details>
+<details><summary>7. Can restarting my device fix speaker problems?</summary><p>Yes. Restarting can resolve temporary software glitches that affect audio playback. However, it will not repair physical speaker damage.</p></details>
+<details><summary>8. How can I improve my speaker sound quality?</summary><p>Adjust volume and equalizer settings, use reliable audio sources, check connections, and keep speaker openings clean.</p></details>
+<details><summary>9. Why are my speakers not working after an update?</summary><p>An operating system update may cause driver or compatibility problems. Check for additional updates and install the correct audio driver from an official source.</p></details>
+<details><summary>10. Is it possible to fix damaged speakers at home?</summary><p>Basic software and connection problems can often be resolved at home. However, damaged internal components generally require professional inspection and repair.</p></details>
+<details><summary>11. How do I know if my speakers are physically damaged?</summary><p>Persistent crackling, buzzing, unusual vibrations, very low output, or complete sound failure may indicate hardware damage, particularly after a drop or liquid exposure.</p></details>
+<details><summary>12. When should I replace my speakers instead of repairing them?</summary><p>Replacement may be more practical when the speaker has severe physical damage, repair costs are high, or the component cannot be restored reliably. A technician can help evaluate the available options.</p></details>
+</div></div></section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="ft">
+<div><a class="logo" href="#top">Fix My Speakers</a><p>Simple, reliable guides to help you troubleshoot audio problems and get clear sound back on every device.</p></div>
+<div><h4>Follow us</h4>
+<div class="soc">
+<a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.7.3-1 1.1-1H17V2h-2.6C11.4 2 10 3.700 10 6.200V8H8v3.500h2V22h4V11.500h2.700L17 8h-3z"/></svg></a>
+<a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.800 3h3l-6.600 7.600L22 21h-6l-4.800-6.300L5.700 21h-3l7-8.100L2.300 3h6.200l4.300 5.700L17.800 3zm-1 16.200h1.700L7.500 4.700H5.700l11.100 14.500z"/></svg></a>
+<a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM17.500 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg></a>
+<a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3-5.200 3z"/></svg></a>
+<a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.500 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3V9zm6 0h2.900v1.600c.5-.9 1.700-1.900 3.500-1.900 3.600 0 4.100 2.400 4.100 5.400V21h-3v-6c0-1.400 0-3.200-2-3.200s-2.300 1.500-2.300 3.100V21H9V9z"/></svg></a>
+</div></div>
+</div>
+<div class="copy">© 2026 Fix My Speakers. All rights reserved.</div>
+</div>
+</footer>
+</body>
+</html>
